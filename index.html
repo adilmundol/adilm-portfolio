@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Adil M — Software Developer</title>
+<title>Adil M — IT Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,7 +42,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   display:flex;align-items:center;justify-content:space-between;
   padding:0 clamp(1rem,5vw,4rem);
   background:rgba(247,243,237,.94);
-  /* Safari needs -webkit- prefix for backdrop-filter */
   -webkit-backdrop-filter:blur(14px);
   backdrop-filter:blur(14px);
   border-bottom:1px solid var(--smoke);
@@ -60,9 +59,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .ham.open s:nth-child(3){-webkit-transform:translateY(-6.5px) rotate(-45deg);transform:translateY(-6.5px) rotate(-45deg)}
 .nav-actions{display:flex;align-items:center;gap:0.6rem}
 
-/* ═══════════════════════════════════
-   HERO
-   ═══════════════════════════════════ */
+/* HERO */
 .hero{
   min-height:100svh;
   padding-top:var(--nav-h);
@@ -72,7 +69,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 }
 #heroBg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;display:block}
 
-/* corner brackets */
 .h-brk{position:absolute;z-index:2;pointer-events:none}
 .h-brk::before,.h-brk::after{content:"";position:absolute;background:rgba(13,13,11,.15)}
 .h-brk-tl{top:calc(var(--nav-h)+1.4rem);left:clamp(1.2rem,6vw,5rem)}
@@ -82,29 +78,25 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .h-brk-br::before{width:24px;height:1px;bottom:0;right:0}
 .h-brk-br::after{width:1px;height:24px;bottom:0;right:0}
 
-/* side label — desktop only */
 .h-side{position:absolute;right:1.5rem;top:50%;-webkit-transform:translateY(-50%);transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:.6rem;z-index:2;pointer-events:none}
 .h-side-line{width:1px;height:48px;background:var(--smoke)}
 .h-side-txt{font-size:.56rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);writing-mode:vertical-rl}
 
-/* hero inner */
 .hero-inner{
   position:relative;z-index:2;
   display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;
   padding:clamp(2rem,5vh,4rem) clamp(1.2rem,6vw,5rem);width:100%;
 }
 
-/* text side */
 .hero-eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.7rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:1.2rem}
 .avail-dot{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2);flex-shrink:0;-webkit-animation:ping 2s ease-in-out infinite;animation:ping 2s ease-in-out infinite}
 @-webkit-keyframes ping{0%,100%{box-shadow:0 0 0 3px rgba(34,197,94,.2)}50%{box-shadow:0 0 0 7px rgba(34,197,94,.07)}}
 @keyframes ping{0%,100%{box-shadow:0 0 0 3px rgba(34,197,94,.2)}50%{box-shadow:0 0 0 7px rgba(34,197,94,.07)}}
 .hero-name{font-family:var(--serif);font-size:clamp(4.5rem,10vw,9.5rem);line-height:.88;letter-spacing:.02em;color:var(--ink);margin-bottom:1.4rem}
 .hero-name em{font-style:normal;color:var(--red)}
-.hero-desc{font-size:.92rem;color:var(--muted);font-weight:300;max-width:420px;line-height:1.82;padding-left:1rem;border-left:2px solid var(--smoke);margin-bottom:2rem}
+.hero-desc{font-size:.92rem;color:var(--muted);font-weight:300;max-width:440px;line-height:1.82;padding-left:1rem;border-left:2px solid var(--smoke);margin-bottom:2rem}
 .hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2rem}
 
-/* Buttons — explicit -webkit- prefixes for Safari transitions */
 .btn-solid{
   display:inline-flex;align-items:center;justify-content:center;
   font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
@@ -126,16 +118,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .hero-meta{display:flex;flex-wrap:wrap;gap:.45rem}
 .hmtag{font-size:.67rem;font-weight:500;letter-spacing:.05em;padding:.24rem .72rem;border:1px solid var(--smoke);color:var(--dim);background:rgba(247,243,237,.7)}
 
-/* ─── VS Code widget ─── */
+/* VS Code widget */
 .vsc{
   width:300px;flex-shrink:0;border-radius:8px;overflow:hidden;
   box-shadow:0 20px 50px rgba(13,13,11,.16),0 3px 10px rgba(13,13,11,.1);
   font-family:var(--mono);
-  /* Float animation — use translate3d for GPU compositing on Safari */
   -webkit-animation:floatY 7s ease-in-out infinite;
   animation:floatY 7s ease-in-out infinite;
   position:relative;z-index:2;
-  /* Force GPU layer on Safari to prevent flicker during animation */
   -webkit-transform:translateZ(0);
   transform:translateZ(0);
   will-change:transform;
@@ -164,7 +154,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .vsc-status{display:flex;align-items:center;justify-content:space-between;padding:.24rem .85rem;background:#c0392b;font-size:.54rem;color:rgba(247,243,237,.92);letter-spacing:.02em}
 .vsc-sl,.vsc-sr{display:flex;gap:.7rem}
 
-/* Resume button */
 .btn-resume{
   display:inline-flex;align-items:center;gap:.5rem;
   font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
@@ -177,9 +166,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .btn-resume:hover{background:transparent;color:var(--red);-webkit-transform:translateY(-2px);transform:translateY(-2px)}
 .btn-resume svg{width:14px;height:14px;flex-shrink:0}
 
-/* ═══════════════════════════════════
-   MARQUEE — JS-driven, works on all iOS Safari
-   ═══════════════════════════════════ */
+/* MARQUEE */
 .marquee{
   background:var(--ink);color:var(--paper);
   padding:.6rem 0;overflow:hidden;white-space:nowrap;
@@ -271,7 +258,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   background:var(--ink);padding:1.9rem 1.7rem;
   display:flex;flex-direction:column;gap:.65rem;
   position:relative;overflow:hidden;
-  /* Ensure pseudo-element transition works on Safari */
   -webkit-transform:translateZ(0);
   transform:translateZ(0);
 }
@@ -335,7 +321,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   width:100%;outline:none;
   -webkit-transition:border-color .18s;transition:border-color .18s;
   border-radius:0;
-  /* Remove iOS Safari default styling */
   -webkit-appearance:none;
   appearance:none;
 }
@@ -359,7 +344,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .footer-links a{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(247,243,237,.35);text-decoration:none;-webkit-transition:color .18s;transition:color .18s}
 .footer-links a:hover{color:var(--paper)}
 
-/* REVEAL — Safari needs translateZ(0) to trigger GPU on animated elements */
+/* REVEAL */
 .reveal{
   opacity:0;
   -webkit-transform:translate3d(0,22px,0);
@@ -372,9 +357,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
 .d2{-webkit-transition-delay:.2s;transition-delay:.2s}
 .d3{-webkit-transition-delay:.32s;transition-delay:.32s}
 
-/* ═══════════════════════════════════
-   RESPONSIVE
-   ═══════════════════════════════════ */
+/* RESPONSIVE */
 @media(max-width:1024px){
   .vsc{width:260px}
   .hero-inner{gap:2rem}
@@ -475,14 +458,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
     <div class="h-side-line"></div>
   </div>
   <div class="hero-inner">
-    <!-- Left: text -->
     <div class="hero-text">
       <p class="hero-eyebrow reveal"><span class="avail-dot"></span>Available for opportunities</p>
       <h1 class="hero-name reveal d1">ADIL<br><em>MUNDOL</em></h1>
-      <p class="hero-desc reveal d2">I'm a Software Developer currently working with Python and Django,
-            contributing to real-world web applications and live production systems.
-            I work on backend development, technical support, server monitoring,
-            and automation while continuously improving my skills.</p>
+      <p class="hero-desc reveal d2">IT Engineer and Computer Science graduate with over a year of hands-on experience in IT operations, server monitoring, email and access administration, and end-user technical support. I troubleshoot hardware, software and system issues, and automate routine tasks to improve efficiency.</p>
       <div class="hero-btns reveal d2">
         <a href="#projects" class="btn-solid">View Work</a>
         <a href="#contact" class="btn-ghost">Let's Talk</a>
@@ -498,12 +477,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
       </div>
       <div class="hero-meta reveal d3">
         <span class="hmtag">Kasaragod, Kerala</span>
-        <span class="hmtag">Python · Django · Automation</span>
+        <span class="hmtag">IT Support · Python · Django</span>
         <span class="hmtag">Open to Techie Roles</span>
       </div>
     </div>
 
-    <!-- Right: VS Code widget -->
+    <!-- VS Code widget -->
     <div class="vsc reveal d2" aria-hidden="true">
       <div class="vsc-bar">
         <span class="vsc-btn vb-r"></span><span class="vsc-btn vb-y"></span><span class="vsc-btn vb-g"></span>
@@ -518,14 +497,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
         <div class="vsc-ln">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15<br>16<br>17<br>18<br>19<br>20<br>21<br>22</div>
         <div class="vsc-cd">
 <span class="tc"># developer.py</span>
-<br><span class="tc"># Adil M — Software Developer</span>
+<br><span class="tc"># Adil M — IT Engineer</span>
 <br>&nbsp;
 <br><span class="tk">from</span> <span class="tpl">typing</span> <span class="tk">import</span> <span class="ts">List</span>
 <br>&nbsp;
 <br>&nbsp;
 <br><span class="tk">class</span> <span class="ts">Developer</span><span class="tpu">:</span>
 <br>&nbsp;&nbsp;<span class="tv">name</span> <span class="to">=</span> <span class="tstr">"Adil M"</span>
-<br>&nbsp;&nbsp;<span class="tv">role</span> <span class="to">=</span> <span class="tstr">"Software Dev"</span>
+<br>&nbsp;&nbsp;<span class="tv">role</span> <span class="to">=</span> <span class="tstr">"IT Engineer"</span>
 <br>&nbsp;&nbsp;<span class="tv">stack</span><span class="tpu">:</span> <span class="ts">List</span><span class="tpu">[</span><span class="ts">str</span><span class="tpu">]</span> <span class="to">=</span> <span class="tpu">[</span>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tstr">"Python"</span><span class="tpu">,</span> <span class="tstr">"Django"</span><span class="tpu">,</span>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tstr">"JavaScript"</span><span class="tpu">,</span>
@@ -550,13 +529,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   </div>
 </section>
 
-<!-- MARQUEE — JS clones content and drives via rAF for iOS Safari compatibility -->
+<!-- MARQUEE -->
 <div class="marquee" aria-hidden="true">
   <div class="mtrack" id="mtrack">
-    <span>Python</span><span class="dot">●</span><span>Django</span><span class="dot">●</span>
-    <span>JavaScript</span><span class="dot">●</span><span>Web Automation</span><span class="dot">●</span>
-    <span>Server Management</span><span class="dot">●</span><span>React Native</span><span class="dot">●</span>
-    <span>Full-Stack Dev</span><span class="dot">●</span><span>Technical Support</span><span class="dot">●</span>
+    <span>Server Monitoring</span><span class="dot">●</span><span>Technical Support</span><span class="dot">●</span>
+    <span>Email &amp; Access Admin</span><span class="dot">●</span><span>Python</span><span class="dot">●</span>
+    <span>Django</span><span class="dot">●</span><span>Web Automation</span><span class="dot">●</span>
+    <span>JavaScript</span><span class="dot">●</span><span>React Native</span><span class="dot">●</span>
   </div>
 </div>
 
@@ -566,21 +545,21 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <h2 class="sec-h reveal d1">WHO I AM</h2>
   <div class="about-grid">
     <div class="profile-block reveal">
-      <div class="profile-img"><img src="profile.jpg" alt="Adil M"/><div class="profile-label">Adil M · Developer</div></div>
+      <div class="profile-img"><img src="profile.jpg" alt="Adil M"/><div class="profile-label">Adil M · IT Engineer</div></div>
       <div class="profile-socials">
         <a href="https://www.linkedin.com/in/adilmundol" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/adilmundol" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
     <div class="about-text reveal d1">
-      <h3>Developer &amp;<br>Problem Solver</h3>
-      <p class="about-p">Software Developer focused on Python and Django, with hands-on experience in production support, automation, and full-stack web applications handling real users and real data.</p>
-      <p class="about-p">I care about clear code, predictable behavior, and interfaces that feel simple and fast. I understand the problem first, then design solutions that are practical, testable, and easy to extend.</p>
+      <h3>IT Engineer &amp;<br>Problem Solver</h3>
+      <p class="about-p">Computer Science graduate with over a year of hands-on experience in IT operations, server monitoring, email and access administration, and end-user technical support.</p>
+      <p class="about-p">I'm skilled at troubleshooting hardware, software and system issues, and at automating routine tasks to improve efficiency. I also build Python and Django web applications, so I'm comfortable on both the support and the development side.</p>
       <ul class="about-list">
         <li>Comfortable working across frontend and backend.</li>
         <li>Enjoy debugging and improving system reliability.</li>
-        <li>Readable and maintainable code.</li>
-        <li>Collaborative, always learning and refining.</li>
+        <li>Works well independently and in a team.</li>
+        <li>Keen to grow in server administration, networking and security systems.</li>
       </ul>
     </div>
   </div>
@@ -592,9 +571,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <h2 class="sec-h reveal d1">SKILLS</h2>
   <p class="sec-sub reveal d1">Hover a category.</p>
   <div class="skills-grid reveal d2">
-    <div class="skill-box"><p class="skill-h">Languages &amp; Frameworks</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
-    <div class="skill-box"><p class="skill-h">Tools &amp; Platforms</p><div class="chips"><span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">Server Management</span><span class="chip">Mail Management</span><span class="chip">Web Automation</span><span class="chip">Web Scraping</span></div></div>
+    <div class="skill-box"><p class="skill-h">IT Support &amp; Operations</p><div class="chips"><span class="chip">Technical Support</span><span class="chip">Troubleshooting</span><span class="chip">Server Monitoring</span><span class="chip">Server Management</span><span class="chip">Email Account Management</span><span class="chip">Access Control</span><span class="chip">Issue Resolution</span></div></div>
+    <div class="skill-box"><p class="skill-h">Automation &amp; Scripting</p><div class="chips"><span class="chip">Python</span><span class="chip">Web Automation</span><span class="chip">Web Scraping</span><span class="chip">Task Automation</span></div></div>
+    <div class="skill-box"><p class="skill-h">Development</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React Native</span></div></div>
+    <div class="skill-box"><p class="skill-h">Databases</p><div class="chips"><span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">Firebase</span></div></div>
     <div class="skill-box"><p class="skill-h">Soft Skills</p><div class="chips"><span class="chip">Problem Solving</span><span class="chip">Adaptability</span><span class="chip">Team Collaboration</span><span class="chip">Time Management</span><span class="chip">Critical Thinking</span></div></div>
+    <div class="skill-box"><p class="skill-h">Languages</p><div class="chips"><span class="chip">English</span><span class="chip">Malayalam</span><span class="chip">Hindi (Basic)</span></div></div>
   </div>
 </section>
 
@@ -604,12 +586,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <h2 class="sec-h reveal d1">EXPERIENCE</h2>
   <div class="exp-list reveal d2">
     <div class="exp-row">
-      <div><p class="exp-co">TicketsWithTours</p><p class="exp-period">2025 – Present</p></div>
-      <div><p class="exp-title">ASSISTANT TECHIE</p><p class="exp-body">Working with production servers, internal tools, and automation to keep systems stable and reduce manual effort. Monitored server health, managed email accounts, and created automation flows.</p><div class="exp-tags"><span class="exp-tag">Server Monitoring</span><span class="exp-tag">Email Management</span><span class="exp-tag">Web Automation</span><span class="exp-tag">Troubleshooting</span></div></div>
+      <div><p class="exp-co">Tickets With Tours</p><p class="exp-period">May 2025 – Oct 2026</p></div>
+      <div><p class="exp-title">ASSISTANT TECHIE (IT SUPPORT &amp; OPERATIONS)</p><p class="exp-body">Monitored production servers to ensure uptime and system stability. Managed email accounts, access control and issue resolution. Automated routine tasks to improve operational efficiency, and provided technical support with backend troubleshooting.</p><div class="exp-tags"><span class="exp-tag">Server Monitoring</span><span class="exp-tag">Access Control</span><span class="exp-tag">Automation</span><span class="exp-tag">Technical Support</span></div></div>
     </div>
     <div class="exp-row">
       <div><p class="exp-co">Techmindz</p><p class="exp-period">Aug 2024 – Jan 2025</p></div>
-      <div><p class="exp-title">PYTHON DJANGO INTERN</p><p class="exp-body">Built and optimized full-stack Django applications. Developed responsive UIs, implemented secure backend APIs, and debugged for performance and stability.</p><div class="exp-tags"><span class="exp-tag">Django</span><span class="exp-tag">Python</span><span class="exp-tag">Full Stack</span><span class="exp-tag">API Development</span></div></div>
+      <div><p class="exp-title">PYTHON DJANGO INTERN</p><p class="exp-body">Developed Django web applications (frontend and backend), built backend APIs and handled database operations. Designed responsive UIs, optimized performance, followed best coding practices and took part in code reviews.</p><div class="exp-tags"><span class="exp-tag">Django</span><span class="exp-tag">Python</span><span class="exp-tag">REST APIs</span><span class="exp-tag">Code Review</span></div></div>
     </div>
   </div>
 </section>
@@ -620,11 +602,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <h2 class="sec-h reveal d1">PROJECTS</h2>
   <p class="sec-sub reveal d1">Hover to reveal.</p>
   <div class="proj-grid reveal d2">
-    <div class="proj-card"><p class="proj-num">01</p><p class="proj-cat">Full-Stack · Productivity</p><h3 class="proj-h">Project &amp; Task Management Tool</h3><p class="proj-body">Kanban boards, role-based access, task assignment, comments, and admin analytics for teams.</p><div class="pchips"><span class="pchip">Django</span><span class="pchip">Python</span><span class="pchip">JavaScript</span><span class="pchip">SQLite</span></div><a href="https://github.com/adilmundol/taskify" target="_blank" rel="noopener" class="proj-lnk">View Code →</a></div>
-    <div class="proj-card"><p class="proj-num">02</p><p class="proj-cat">AI · Computer Vision</p><h3 class="proj-h">Road Damage Detection System</h3><p class="proj-body">YOLOv5-based AI detecting cracks, potholes, and surface defects for automated road inspection.</p><div class="pchips"><span class="pchip">Python</span><span class="pchip">YOLOv5</span><span class="pchip">OpenCV</span><span class="pchip">Deep Learning</span></div></div>
-    <div class="proj-card"><p class="proj-num">03</p><p class="proj-cat">Full-Stack · Social</p><h3 class="proj-h">Instagram Clone</h3><p class="proj-body">Social app with posts, likes, comments, image upload, auth flows, and responsive profiles.</p><div class="pchips"><span class="pchip">Django</span><span class="pchip">Python</span><span class="pchip">HTML/CSS</span><span class="pchip">SQLite</span></div><a href="https://github.com/adilmundol/instagram_django" target="_blank" rel="noopener" class="proj-lnk">View Code →</a></div>
+    <div class="proj-card"><p class="proj-num">01</p><p class="proj-cat">Full-Stack · Productivity</p><h3 class="proj-h">Project &amp; Task Management Tool</h3><p class="proj-body">Role-based Admin and User access for secure task handling, project and task management with priority and status tracking, Kanban board, comments, notifications and an admin dashboard.</p><div class="pchips"><span class="pchip">Python</span><span class="pchip">Django</span><span class="pchip">HTML/CSS</span><span class="pchip">JavaScript</span><span class="pchip">SQLite</span></div><a href="https://github.com/adilmundol/taskify" target="_blank" rel="noopener" class="proj-lnk">View Code →</a></div>
+    <div class="proj-card"><p class="proj-num">02</p><p class="proj-cat">AI · College Project</p><h3 class="proj-h">Road Damage Detection System</h3><p class="proj-body">AI system that detects and classifies road surface damage such as potholes and cracks from images using YOLOv5, supporting automated inspection through image-based analysis.</p><div class="pchips"><span class="pchip">Python</span><span class="pchip">YOLOv5</span><span class="pchip">OpenCV</span></div></div>
+    <div class="proj-card"><p class="proj-num">03</p><p class="proj-cat">Full-Stack · Social</p><h3 class="proj-h">Instagram Clone</h3><p class="proj-body">Full-stack social media clone with user authentication, profiles, post management, image upload, likes and comments, and a responsive UI closely matching Instagram's layout.</p><div class="pchips"><span class="pchip">Python</span><span class="pchip">Django</span><span class="pchip">HTML/CSS</span><span class="pchip">JavaScript</span><span class="pchip">SQLite</span></div><a href="https://github.com/adilmundol/instagram_django" target="_blank" rel="noopener" class="proj-lnk">View Code →</a></div>
     <div class="proj-card"><p class="proj-num">04</p><p class="proj-cat">Frontend · Clone</p><h3 class="proj-h">Facebook Login Page Clone</h3><p class="proj-body">Pixel-accurate Facebook login with responsive layout, form validation, and basic auth.</p><div class="pchips"><span class="pchip">Django</span><span class="pchip">Python</span><span class="pchip">HTML/CSS</span><span class="pchip">JS</span></div><a href="https://github.com/adilmundol/django_facebook" target="_blank" rel="noopener" class="proj-lnk">View Code →</a></div>
-    <div class="proj-card"><p class="proj-num">05</p><p class="proj-cat">Mobile · React Native</p><h3 class="proj-h">Culinary Operations Management</h3><p class="proj-body">React Native app for food ordering, menu management, and real-time order tracking.</p><div class="pchips"><span class="pchip">React Native</span><span class="pchip">Expo</span><span class="pchip">Firebase</span><span class="pchip">JS</span></div></div>
+    <div class="proj-card"><p class="proj-num">05</p><p class="proj-cat">Mobile · React Native</p><h3 class="proj-h">Culinary Operations Management System</h3><p class="proj-body">Mobile app that streamlines canteen and restaurant operations, with food ordering, order tracking, admin-controlled menu management and real-time order updates and notifications.</p><div class="pchips"><span class="pchip">Expo</span><span class="pchip">React Native</span><span class="pchip">Firebase</span></div></div>
   </div>
 </section>
 
@@ -633,9 +615,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <div class="sec-label reveal">Academic</div>
   <h2 class="sec-h reveal d1">EDUCATION</h2>
   <div class="edu-grid reveal d2">
-    <div class="edu-card"><p class="edu-n">01</p><h3 class="edu-title">B.Tech — Computer Science &amp; Engineering</h3><p class="edu-inst">Vimal Jyothi Engineering College, Kannur</p><p class="edu-date">Sep 2020 – Jul 2024 · CGPA 7.24</p></div>
-    <div class="edu-card"><p class="edu-n">02</p><h3 class="edu-title">Higher Secondary — Biology Science</h3><p class="edu-inst">TIHSS Naimaramoola</p><p class="edu-date">Jun 2018 – Jun 2020 · 84%</p></div>
-    <div class="edu-card"><p class="edu-n">03</p><h3 class="edu-title">SSLC</h3><p class="edu-inst">TIHSS Naimaramoola</p><p class="edu-date">Jun 2017 – Jun 2018 · 96%</p></div>
+    <div class="edu-card"><p class="edu-n">01</p><h3 class="edu-title">B.Tech — Computer Science &amp; Engineering</h3><p class="edu-inst">Vimal Jyothi Engineering College, Chemperi, Kannur</p><p class="edu-date">2020 – 2024 · CGPA 7.24</p></div>
+    <div class="edu-card"><p class="edu-n">02</p><h3 class="edu-title">Kerala State Board — Higher Secondary (Biology Science)</h3><p class="edu-inst">TIHSS Naimaramoola, Kasaragod</p><p class="edu-date">2018 – 2020 · 84%</p></div>
+    <div class="edu-card"><p class="edu-n">03</p><h3 class="edu-title">Kerala State Board — Secondary (10th)</h3><p class="edu-inst">TIHSS Naimaramoola, Kasaragod</p><p class="edu-date">2017 – 2018 · 96%</p></div>
   </div>
 </section>
 
@@ -649,7 +631,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
       <div class="clist">
         <div class="crow"><span class="crow-label">Email</span><a href="mailto:adilmundol@gmail.com">adilmundol@gmail.com</a></div>
         <div class="crow"><span class="crow-label">Phone</span><a href="tel:+918281732268">+91 82817 32268</a></div>
-        <div class="crow"><span class="crow-label">Location</span><span>Kasaragod, Kerala, India</span></div>
+        <div class="crow"><span class="crow-label">Location</span><span>Mundol House, Naimaramoola, Muttathodhy, Kasaragod, Kerala</span></div>
+        <div class="crow"><span class="crow-label">Portfolio</span><a href="https://adilm-portfolio.com" target="_blank" rel="noopener">adilm-portfolio.com</a></div>
         <div class="crow"><span class="crow-label">Resume</span><a href="resume.pdf">Download PDF ↓</a></div>
         <div class="crow"><span class="crow-label">LinkedIn</span><a href="https://www.linkedin.com/in/adilmundol" target="_blank" rel="noopener">linkedin.com/in/adilmundol</a></div>
         <div class="crow"><span class="crow-label">GitHub</span><a href="https://github.com/adilmundol" target="_blank" rel="noopener">github.com/adilmundol</a></div>
@@ -673,8 +656,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;
   <span class="footer-logo">ADIL M.</span>
   <span class="footer-copy">© <span id="yr"></span> All rights reserved.</span>
   <div class="footer-links">
-    <a href="https://www.linkedin.com/in/adilmundol" target="_blank">LinkedIn</a>
-    <a href="https://github.com/adilmundol" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/adilmundol" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/adilmundol" target="_blank" rel="noopener">GitHub</a>
     <a href="mailto:adilmundol@gmail.com">Email</a>
   </div>
 </footer>
@@ -686,8 +669,6 @@ const ham = document.getElementById("ham"), menu = document.getElementById("navM
 ham.addEventListener("click", () => { ham.classList.toggle("open"); menu.classList.toggle("open"); });
 menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { ham.classList.remove("open"); menu.classList.remove("open"); }));
 
-// IntersectionObserver for reveal animations
-// On iOS Safari, rootMargin tweak helps fire more reliably
 const io = new IntersectionObserver(
   es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add("vis"); }),
   { threshold: 0.06, rootMargin: "0px 0px -40px 0px" }
@@ -741,29 +722,20 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
   });
 })();
 
-// JS-driven marquee — works on all iOS Safari versions
-// Avoids CSS animation + translate3d -50% bug where width isn't computed in time
+// JS-driven marquee (works on iOS Safari)
 (function(){
   var track = document.getElementById("mtrack");
   if (!track) return;
-
-  // Respect reduced motion
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  // Clone the original content once so we have a seamless loop
   var clone = track.innerHTML;
   track.innerHTML = clone + clone;
 
   var x = 0;
-  var speed = 0.6; // px per frame — adjust to taste
+  var speed = 0.6;
   var halfW = 0;
 
-  function measure() {
-    // Half = one full copy width (the seam point to reset at)
-    halfW = track.scrollWidth / 2;
-  }
-
-  // Measure after fonts/layout settle
+  function measure() { halfW = track.scrollWidth / 2; }
   setTimeout(measure, 200);
   window.addEventListener("resize", measure);
 
@@ -774,7 +746,6 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
   function tick() {
     if (!paused) {
       x -= speed;
-      // When we've scrolled one full copy, snap back silently
       if (halfW > 0 && Math.abs(x) >= halfW) x = 0;
       track.style.webkitTransform = "translate3d(" + x + "px,0,0)";
       track.style.transform       = "translate3d(" + x + "px,0,0)";
