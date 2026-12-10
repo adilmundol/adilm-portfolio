@@ -340,8 +340,10 @@
           transform: translateX(-50%);
         }
       }
-      .ticker:hover .ticker-track {
-        animation-play-state: paused;
+      @media (hover: hover) and (pointer: fine) {
+        .ticker:hover .ticker-track {
+          animation-play-state: paused;
+        }
       }
 
       section {
@@ -942,9 +944,6 @@
         html {
           scroll-behavior: auto;
         }
-        .ticker-track {
-          animation: none;
-        }
         .cursor-glow {
           display: none;
         }
@@ -998,7 +997,7 @@
           <img src="Designer.png" alt="Adil M" />
           <div class="profile-meta">
             <strong>IT Engineer</strong>
-            <span>Python · Django · IT Operations</span>
+            <span>IT Support · Automation · Python</span>
           </div>
         </div>
       </div>
